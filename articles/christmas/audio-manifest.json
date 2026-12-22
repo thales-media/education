@@ -1,0 +1,12 @@
+[
+  {"file": "01-christmas-and-christmas-eve.wav", "lines": ["Christmas", "Christmas Eve"]},
+  {"file": "02-christmas-tree.wav", "lines": ["Christmas tree"]},
+  {"file": "03-ornament.wav", "lines": ["ornament"]},
+  {"file": "04-stocking.wav", "lines": ["stocking"]},
+  {"file": "05-santa-claus.wav", "lines": ["Santa Claus"]},
+  {"file": "06-reindeer.wav", "lines": ["reindeer"]},
+  {"file": "07-sleigh.wav", "lines": ["sleigh"]},
+  {"file": "08-carol.wav", "lines": ["carol"]},
+  {"file": "09-gingerbread.wav", "lines": ["gingerbread"]},
+  {"file": "10-christmas-greetings.wav", "lines": ["Merry Christmas!", "Wishing you a wonderful Christmas!"]}
+]

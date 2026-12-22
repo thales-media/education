@@ -1,0 +1,11 @@
+# 圣诞节插画生成提示词
+
+由内置 imagegen 生成。词汇插画从同一张图按格导出为 12 张小图。
+
+## 封面
+
+Use case: illustration-story. Asset: wide 2.35:1 WeChat cover for a Chinese family English-learning article. Warm editorial gouache and textured papercut illustration on ivory paper. Left half contains just the headline “圣诞节英语” in large legible dark evergreen simplified Chinese and the smaller subtitle “听发音 · 学词汇 · 说祝福”. Right half shows a whimsical but refined decorated evergreen tree, a little red stocking, a gingerbread star and two wrapped gifts, with a few understated gold stars. Forest green, warm cream, and restrained cranberry red. Calm, spacious, magazine quality, generous margins and all text and subject matter away from the edges and within the central vertically safe band so a 2.35:1 center crop is safe. Do not add words, logos, borders, or watermarks.
+
+## 词汇与祝福插画
+
+Use case: illustration-story. Asset: one vocabulary illustration contact sheet for a Chinese children's holiday English article, tightly specified for exporting individual square tiles. Layout: exactly 4 columns by 3 rows of 12 equal square cells on a flat white background, fill the canvas evenly, 4:3 landscape. Each cell has a single centered illustration occupying about 65% of its cell width and height. No borders or grid lines. Absolutely no objects crossing cells. From left to right, TOP ROW: (1) two red Christmas bells with holly, (2) a dark winter Christmas Eve window with a crescent moon outside and a glowing candle inside, (3) a green decorated Christmas tree, (4) one red round tree bauble on a ribbon. MIDDLE ROW: (5) one red and cream Christmas stocking, (6) Santa Claus with a friendly round face, white beard and red cap, (7) one brown reindeer with branching antlers, (8) wooden snow sleigh with red runners and tiny gifts on the seat. BOTTOM ROW: (9) two green-red holiday carol singers holding sheet music, with tiny music notes, (10) one gingerbread person cookie with white icing, (11) a festive folded greeting card with a tiny green tree on its front, (12) a warm cream envelope tied with red ribbon and evergreen sprig. Cohesive painterly gouache and textured paper-cut spots, evergreen, muted red and gold. Objects clear at 64 pixels. No written words, no numerals, no box edges or shadows beyond each cell.
