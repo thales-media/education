@@ -2,7 +2,7 @@
 
 ![圣诞节英语主题封面](assets/cover.png)
 
-明天是平安夜，后天是圣诞节。圣诞树上的挂饰、故事里拉雪橇的驯鹿，用英语怎么说？和孩子一起听一听、读一读这10个词汇，再学两句可以写在贺卡上的祝福吧。
+圣诞树上的挂饰、故事里拉雪橇的驯鹿，用英语怎么说？和孩子一起听一听、读一读这10个词汇，再学两句可以写在贺卡上的祝福吧。
 
 ## 平安夜和圣诞节是哪天？
 
@@ -32,21 +32,27 @@ Over time, Christmas came to include many different customs. Today, people may d
 
 ### 从狄更斯的《圣诞颂歌》读起
 
+![1867年的查尔斯·狄更斯肖像](assets/charles-dickens-1867.jpg)
+
+查尔斯·狄更斯（Charles Dickens，1812年2月7日—1870年6月9日）是英国维多利亚时代的小说家，代表作有《雾都孤儿》《双城记》和《圣诞颂歌》[10]。
+
+![《圣诞颂歌》1843年初版布面烫金封皮](assets/a-christmas-carol-1843-cover.jpg)
+
 故事快结束时，斯克鲁奇决心改变自己。他说：
 
 > I will honour Christmas in my heart, and try to keep it all the year.
 
 我会把圣诞节的精神放在心里，努力让它贯穿一整年。
 
-查尔斯·狄更斯（Charles Dickens），《圣诞颂歌》（*A Christmas Carol*，1843年），第四节（Stave Four）[10]。
+查尔斯·狄更斯（Charles Dickens），《圣诞颂歌》（*A Christmas Carol*，1843年），第四节（Stave Four）[11]。
 
 ## 先认清这两个日子
 
-### <img src="assets/vocabulary/christmas.png" width="64" height="64" alt="圣诞节插画"> Christmas /ˈkrɪsməs/
+### ![圣诞节插画](assets/vocabulary/christmas.png) Christmas /ˈkrɪsməs/
 
 **圣诞节** 拼写里的 **t** 不发音，重音在第一音节。
 
-### <img src="assets/vocabulary/christmas-eve.png" width="64" height="64" alt="平安夜插画"> Christmas Eve /ˌkrɪsməs ˈiːv/
+### ![平安夜插画](assets/vocabulary/christmas-eve.png) Christmas Eve /ˌkrɪsməs ˈiːv/
 
 **平安夜；圣诞节前一天** 跟读时，把 **Eve** 读得稍重一些。
 
@@ -56,7 +62,7 @@ Over time, Christmas came to include many different customs. Today, people may d
 
 ## 圣诞树与小礼物
 
-### <img src="assets/vocabulary/christmas-tree.png" width="64" height="64" alt="圣诞树插画"> Christmas tree /ˈkrɪsməs ˌtriː/
+### ![圣诞树插画](assets/vocabulary/christmas-tree.png) Christmas tree /ˈkrɪsməs ˌtriː/
 
 **圣诞树** “装饰圣诞树”可以说 **decorate the Christmas tree**。
 
@@ -64,7 +70,7 @@ Over time, Christmas came to include many different customs. Today, people may d
 
 ---
 
-### <img src="assets/vocabulary/ornament.png" width="64" height="64" alt="树上挂饰插画"> ornament /ˈɔrnəmənt/
+### ![树上挂饰插画](assets/vocabulary/ornament.png) ornament /ˈɔrnəmənt/
 
 **装饰品；挂饰** 圣诞树上的彩球就是一种 **ornament**。
 
@@ -72,7 +78,7 @@ Over time, Christmas came to include many different customs. Today, people may d
 
 ---
 
-### <img src="assets/vocabulary/stocking.png" width="64" height="64" alt="圣诞袜插画"> stocking /ˈstɑːkɪŋ/
+### ![圣诞袜插画](assets/vocabulary/stocking.png) stocking /ˈstɑːkɪŋ/
 
 **长袜** 节日里挂起来装小礼物的袜子，可以说 **Christmas stocking**。
 
@@ -82,7 +88,7 @@ Over time, Christmas came to include many different customs. Today, people may d
 
 ## 圣诞故事与节日味道
 
-### <img src="assets/vocabulary/santa-claus.png" width="64" height="64" alt="圣诞老人插画"> Santa Claus /ˈsæntə ˌklɑːz/
+### ![圣诞老人插画](assets/vocabulary/santa-claus.png) Santa Claus /ˈsæntə ˌklɑːz/
 
 **圣诞老人** 故事里给孩子送礼物的人，也常简称 **Santa**。
 
@@ -90,7 +96,7 @@ Over time, Christmas came to include many different customs. Today, people may d
 
 ---
 
-### <img src="assets/vocabulary/reindeer.png" width="64" height="64" alt="驯鹿插画"> reindeer /ˈreɪndɪr/
+### ![驯鹿插画](assets/vocabulary/reindeer.png) reindeer /ˈreɪndɪr/
 
 **驯鹿** 一只可以说 **one reindeer**，两只也可以说 **two reindeer**。
 
@@ -98,7 +104,7 @@ Over time, Christmas came to include many different customs. Today, people may d
 
 ---
 
-### <img src="assets/vocabulary/sleigh.png" width="64" height="64" alt="雪橇插画"> sleigh /sleɪ/
+### ![雪橇插画](assets/vocabulary/sleigh.png) sleigh /sleɪ/
 
 **雪橇** 故事里驯鹿拉的就是这种雪橇。**sleigh** 和 **play** 押韵。
 
@@ -106,7 +112,7 @@ Over time, Christmas came to include many different customs. Today, people may d
 
 ---
 
-### <img src="assets/vocabulary/carol.png" width="64" height="64" alt="唱圣诞颂歌插画"> carol /ˈkerəl/
+### ![唱圣诞颂歌插画](assets/vocabulary/carol.png) carol /ˈkerəl/
 
 **颂歌** 狄更斯的书名 *A Christmas Carol*，直译就是“一首圣诞颂歌”。
 
@@ -114,7 +120,7 @@ Over time, Christmas came to include many different customs. Today, people may d
 
 ---
 
-### <img src="assets/vocabulary/gingerbread.png" width="64" height="64" alt="姜饼人插画"> gingerbread /ˈdʒɪndʒɚbred/
+### ![姜饼人插画](assets/vocabulary/gingerbread.png) gingerbread /ˈdʒɪndʒɚbred/
 
 **姜饼** 做成人形的姜饼可以叫 **a gingerbread man**。
 
@@ -124,11 +130,11 @@ Over time, Christmas came to include many different customs. Today, people may d
 
 ## 学会两句圣诞祝福
 
-### <img src="assets/vocabulary/merry-christmas.png" width="64" height="64" alt="圣诞贺卡插画"> Merry Christmas! /ˈmeri ˈkrɪsməs/
+### ![圣诞贺卡插画](assets/vocabulary/merry-christmas.png) Merry Christmas! /ˈmeri ˈkrɪsməs/
 
 **圣诞快乐！** 见面打招呼、发消息或写贺卡，都可以用这一句。
 
-### <img src="assets/vocabulary/wishing-you-a-wonderful-christmas.png" width="64" height="64" alt="装着祝福的信封插画"> Wishing you a wonderful Christmas! /ˈwɪʃɪŋ ju ə ˈwʌndɚfəl ˈkrɪsməs/
+### ![装着祝福的信封插画](assets/vocabulary/wishing-you-a-wonderful-christmas.png) Wishing you a wonderful Christmas! /ˈwɪʃɪŋ ju ə ˈwʌndɚfəl ˈkrɪsməs/
 
 **祝你度过一个美好的圣诞节！** 想在贺卡里多写一句祝福，可以试试这一句。
 
@@ -138,7 +144,7 @@ Over time, Christmas came to include many different customs. Today, people may d
 
 今天，可以和孩子一起做张小贺卡。让孩子选一句英文祝福，再加一句自己的话，比如“希望放假时我们还能一起做饼干”。你们想把这张卡送给谁？
 
-词汇释义和美式读音参考剑桥词典[2]。发音为合成语音，封面与插画由AI生成。
+词汇释义和美式读音参考剑桥词典[2]。发音为合成语音，文章头图与词汇插画由AI生成。
 
 ## 参考文献
 
@@ -169,5 +175,8 @@ Over time, Christmas came to include many different customs. Today, people may d
 [9] Kate Woodford，*Season’s Greetings!*，剑桥词典博客，2011年。  
 <https://dictionaryblog.cambridge.org/2011/12/20/seasons-greetings/>
 
-[10] Charles Dickens，*A Christmas Carol*，Stave Four，1843年。Project Gutenberg 电子版。  
+[10] 美国国家公园管理局，*Charles Dickens*，生平及作品简介。<br>
+<https://home.nps.gov/people/charles-dickens.htm>
+
+[11] Charles Dickens，*A Christmas Carol*，Stave Four，1843年。Project Gutenberg 电子版。<br>
 <https://www.gutenberg.org/files/46/46-h/46-h.htm>

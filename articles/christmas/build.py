@@ -3,6 +3,7 @@
 import base64
 from html import escape
 import json
+from mimetypes import guess_type
 from pathlib import Path
 import re
 import struct
@@ -29,6 +30,14 @@ STYLES = {
 def data_uri(relative_path, mime_type):
     encoded = base64.b64encode((ROOT / relative_path).read_bytes()).decode('ascii')
     return f'data:{mime_type};base64,{encoded}'
+
+
+def embed_image(match):
+    path = match[2]
+    mime_type, _ = guess_type(path)
+    if not mime_type or not mime_type.startswith('image/'):
+        raise ValueError(f'Unsupported article image: {path}')
+    return match[1] + data_uri(path, mime_type) + match[3]
 
 
 def checked_audio(relative_path):
@@ -138,14 +147,20 @@ def main():
 
     article = markdown(source)
     pictures = IMAGE.findall(article)
-    cover = pictures[0][1]
-    if len(pictures) != 13 or cover != 'assets/cover.png':
-        raise ValueError('Expected the cover and 12 article illustrations.')
+    cover = 'assets/cover.png'
+    if not pictures or pictures[0][1] != cover:
+        raise ValueError('Expected the article cover before the illustrations.')
     for tag, style in STYLES.items():
         article = re.sub(fr'<{tag}(?=[\s>/])', f'<{tag} style="{style}"', article)
-    article = article.replace(
-        'width="64" height="64"',
-        'width="64" height="64" style="width:64px;height:64px;vertical-align:middle;margin-right:8px"',
+    article = re.sub(
+        r'(src="assets/vocabulary/[^"]+")',
+        r'\1 width="64" height="64" style="width:64px;height:64px;vertical-align:middle;margin-right:8px"',
+        article,
+    )
+    article = re.sub(
+        r'(src="assets/[^"/]+\.jpg")',
+        r'\1 width="190" style="width:190px;max-width:100%;height:auto"',
+        article,
     )
     article = article.replace(
         f'src="{cover}"',
@@ -170,7 +185,7 @@ def main():
         '<p id="status" role="status" aria-live="polite">点击发音按钮，听一听，再跟读。</p>'
     )
     reader = AUDIO_LINK.sub(reader_audio, article)
-    reader = IMAGE.sub(lambda match: match[1] + data_uri(match[2], 'image/png') + match[3], reader)
+    reader = IMAGE.sub(embed_image, reader)
     reader = reader.replace('<h2 ', toolbar + '<h2 ', 1)
     script = '<script>' + PLAYER_SCRIPT.replace('CLIP_DATA', json.dumps(clips)) + '</script>'
     reader = page(title, f'<main style="{BODY_STYLE}">{reader}</main>', f'<style>{READER_STYLE}</style>', script)
