@@ -1,0 +1,10 @@
+生成工具：内置 ImageGen
+参考图：starter-village-and-new-map.png
+
+Use case: illustration-story
+Asset type: a two-panel retro pixel-art comic for an article comparing two attacks on the same easy enemy.
+Reference image: use the attached comic as the visual and character reference. Retain the composition, environment, red-caped chibi hero, dark-and-gold labels, green slime, and pixel treatment of the first two panels. Produce a new two-panel image containing ONLY those two village scenes. Do not include the third wilderness panel. Stitch the two equal-width scenes across a wide landscape canvas with a vertical divider, each panel readable on a phone.
+Important change: give the two heroes strikingly different weapon shapes and materials, clear even in silhouette. In the LEFT panel, the hero hits the slime with a plain, short tan wooden sword with wood grain, a simple crossguard and a blunt little blade. In the RIGHT panel, the hero hits its counterpart with a big silver-and-blue war hammer, its chunky rectangular metal head clearly visible. The hammer is held by its handle and never looks like a sword.
+Each slime has exactly 10 starting HP. In both panels the single hit makes the whole green slime break apart into the same number and size of pixel particles. Show the same clear one-hit defeat effect on both, with no gore and no second attack. The comparison is the different weapons and the same outcome, not different sizes of effect. Keep the monster, perspective, action scale and village backdrop closely matched on both sides.
+Large exact labels: in the LEFT panel "ATK 10" over the hero and "10 HP" by the matching slime. In the RIGHT panel "ATK 100" over the hero and "10 HP" by its matching slime. Use gold block-pixel type and matte dark backing to keep all numerals clear.
+Warm original fantasy RPG storybook aesthetic, crisp square pixels. No other text, lettering, digits, logos or watermark.

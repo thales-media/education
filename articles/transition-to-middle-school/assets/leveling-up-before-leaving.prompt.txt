@@ -1,0 +1,9 @@
+生成工具：内置 ImageGen
+参考图：two-weapons-one-hit.png
+
+Use case: illustration-story. Asset: a separate wide three-panel pixel-art comic illustrating the benefit of leveling up BEFORE you leave the starter village.
+The reference image is for original style, recurring adventurer and sunlit starter village only. Use the same brown hair, blue tunic, red cape, small original green slime, and pixel art. Draw a new left-to-right sequence that all happens INSIDE the village on the familiar, safe side of its gates. About 2.35:1 landscape, equal panels and slim dark dividers; large, distinct silhouettes readable on a phone.
+Panel 1: in the village yard, the adventurer easily one-hits a little green slime with a wooden sword. A simple small puff of pixels shows the familiar challenge ending. The closed village gate is visible far behind.
+Panel 2: still inside that same village, the adventurer chooses a tougher training challenge: wearing the very same outfit and using a simple wooden shield, he keeps up with an agile blue slime hopping sideways between three wooden training posts. Clear arc-lines show the blue slime's movement. Hero appears focused, practicing footwork and timing. Include a few amber experience motes and a single clear upward chevron that reads as leveling up. No victory explosion, and no weapons hitting a person.
+Panel 3: still on the village side of the wooden gate, the now confident adventurer fastens his backpack and sets off toward the closed gate, holding the same well-used wooden shield. The village buildings are still visible behind him. Suggest being ready for more after training. Do not show the new map or any boar in this comic.
+Keep the same sunny village look across the three panels, golden light, saturated recognizable colors, crisp 16-bit game pixel clusters, hand-drawn pixel charm, clear action, no exact copy of any existing video game. No words, letters, numbers, logos, labels, watermark or gore.
