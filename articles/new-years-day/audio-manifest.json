@@ -1,0 +1,38 @@
+[
+  {
+    "file": "01-day.wav",
+    "lines": [
+      "New Year's Day"
+    ]
+  },
+  {
+    "file": "02-eve.wav",
+    "lines": [
+      "New Year's Eve"
+    ]
+  },
+  {
+    "file": "03-countdown.wav",
+    "lines": [
+      "New Year's countdown"
+    ]
+  },
+  {
+    "file": "06-resolution.wav",
+    "lines": [
+      "New Year's resolution"
+    ]
+  },
+  {
+    "file": "04-happy.wav",
+    "lines": [
+      "Happy New Year!"
+    ]
+  },
+  {
+    "file": "05-wishes.wav",
+    "lines": [
+      "Wishing you a happy and healthy new year!"
+    ]
+  }
+]

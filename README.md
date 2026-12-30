@@ -11,6 +11,7 @@
 | 2026-11-25 | [感恩节英语｜10个单词，把感谢说出来](articles/thanksgiving/index.md) | 草稿，附音标与可播放版 |
 | 2026-12-23 | [圣诞节英语｜10个词汇，把祝福说出来](articles/christmas/index.md) | 待发布，附音标与10条音频 |
 | 2026-12-23 | [小学成绩明明很好，初中为何掉了下来](articles/transition-to-middle-school/index.md) | 草稿 |
+| 2026-12-24 | [元旦英语｜从跨年倒数到新年祝福](articles/new-years-day/index.md) | 草稿，附音标与6条音频 |
 
 ## 文件组织
 
