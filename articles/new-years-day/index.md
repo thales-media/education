@@ -134,28 +134,16 @@ What would you say to the person next to you?
 
 ## 参考文献
 
-1. 美国人事管理局（OPM），2027 Holiday Schedule。  
-    <https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/#url=2027>
-2. Cambridge Learner’s Dictionary， New Year’s Eve。  
-    <https://dictionary.cambridge.org/dictionary/learner-english/new-year-s-eve>
-3. 美国国会图书馆，Today in History — August 15，英国及其殖民地改用公历和调整新年日期的历史。  
-    <https://www.loc.gov/item/today-in-history/august-15/>
-4. Times Square Alliance，New Year’s Eve FAQ，纽约时报广场跨年落球时间与过程。  
-    <https://www.timessquarenyc.org/nye/nye-faq>
-5. 孙中山，《临时大总统改历改元通电》，1912年1月2日。  
-    <https://zh.wikisource.org/zh-hans/臨時大總統改曆改元通電>
-6. 《北京日报》，《春节古时称“元旦”》，北京市政府网站转载，2019年2月1日。  
-    <https://www.beijing.gov.cn/renwen/pjsx/201902/t20190201_1874837.html>
-7. 政务院，《全国年节及纪念日放假办法》，1949年12月23日原文，第一项。  
-    <https://xzfg.moj.gov.cn/front/law/detail?LawID=739>
-8. Emily Brontë，Wuthering Heights，1847年，第34章，Project Gutenberg。节选中文为自译。  
-    <https://www.gutenberg.org/files/768/768-h/768-h.htm>
-9. Edith Wharton，Old New York: New Year’s Day (The ’Seventies)，1924年，第一章，Project Gutenberg。所引版本正文将 day 小写，中文为自译。  
-    <https://www.gutenberg.org/cache/epub/61321/pg61321-images.html>
-10. Cambridge Dictionary，countdown 和 New Year’s resolution。  
-    <https://dictionary.cambridge.org/dictionary/english/countdown>
-11. Emily Brontë，作家生平与作品。  
-    <https://www.wuthering-heights.co.uk/emily-bronte>
-12. The Mount，Edith Wharton；普利策奖官网，The Age of Innocence。  
-    <https://www.edithwharton.org/discover/edith-wharton/>
+1. 美国人事管理局（OPM），[2027 Holiday Schedule](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/#url=2027)。
+2. Cambridge Learner’s Dictionary， [New Year’s Eve](https://dictionary.cambridge.org/dictionary/learner-english/new-year-s-eve)。
+3. 美国国会图书馆，[Today in History — August 15](https://www.loc.gov/item/today-in-history/august-15/)，英国及其殖民地改用公历和调整新年日期的历史。
+4. Times Square Alliance，[New Year’s Eve FAQ](https://www.timessquarenyc.org/nye/nye-faq)，纽约时报广场跨年落球时间与过程。
+5. 孙中山，[《临时大总统改历改元通电》](https://zh.wikisource.org/zh-hans/臨時大總統改曆改元通電)，1912年1月2日。
+6. 《北京日报》，[《春节古时称“元旦”》](https://www.beijing.gov.cn/renwen/pjsx/201902/t20190201_1874837.html)，北京市政府网站转载，2019年2月1日。
+7. 政务院，[《全国年节及纪念日放假办法》](https://xzfg.moj.gov.cn/front/law/detail?LawID=739)，1949年12月23日原文，第一项。
+8. Emily Brontë，[Wuthering Heights](https://www.gutenberg.org/files/768/768-h/768-h.htm)，1847年，第34章，Project Gutenberg。节选中文为自译。
+9. Edith Wharton，[Old New York: New Year’s Day (The ’Seventies)](https://www.gutenberg.org/cache/epub/61321/pg61321-images.html)，1924年，第一章，Project Gutenberg。所引版本正文将 day 小写，中文为自译。
+10. Cambridge Dictionary，[countdown](https://dictionary.cambridge.org/dictionary/english/countdown) 和 New Year’s resolution。
+11. [Emily Brontë](https://www.wuthering-heights.co.uk/emily-bronte)，作家生平与作品。
+12. The Mount，[Edith Wharton](https://www.edithwharton.org/discover/edith-wharton/)；普利策奖官网，The Age of Innocence。
 

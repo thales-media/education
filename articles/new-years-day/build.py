@@ -142,11 +142,11 @@ audio.addEventListener('ended', playNext);
 
 def show_sources(match):
     entry = match.group()
-    return re.sub(
-        r'<a href="(https?://[^"]+)">.*?</a>',
-        r'<span style="font-size:14px;overflow-wrap:anywhere;word-break:break-all">\1</span>',
-        entry,
-    )
+    urls = re.findall(r'<a href="(https?://[^"]+)">', entry)
+    entry = re.sub(r'<a href="https?://[^"]+">(.*?)</a>', r'\1', entry)
+    for url in urls:
+        entry += f'<br><span style="font-size:14px;overflow-wrap:anywhere;word-break:break-all">{url}</span>'
+    return entry
 
 
 def main():
