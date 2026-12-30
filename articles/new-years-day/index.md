@@ -159,4 +159,3 @@ What would you say to the person next to you?
 12. The Mount，Edith Wharton；普利策奖官网，The Age of Innocence。  
     <https://www.edithwharton.org/discover/edith-wharton/>
 
-**图片来源**　艾米莉·勃朗特肖像 · 《呼啸山庄》电子版封面 · 伊迪丝·华顿肖像，故居 The Mount · 《元旦》书封，Project Gutenberg。主题封面、词条插画和英语跟读语音由 AI 生成。
